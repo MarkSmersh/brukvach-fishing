@@ -75,16 +75,25 @@
 			required
 		/>
 		Numer telefonu komórkowego ({formatRange}):
+		<!-- <input -->
+		<!-- 	style:accent-color={`rgb(${color})`} -->
+		<!-- 	style:background-color={`rgb(${color})`} -->
+		<!-- 	oninput={(v) => (range = v.currentTarget.value)} -->
+		<!-- 	name="phone" -->
+		<!-- 	type="range" -->
+		<!-- 	min="100000000" -->
+		<!-- 	max="999999999" -->
+		<!-- 	minlength="1" -->
+		<!-- 	required -->
+		<!-- /> -->
 		<input
-			style:accent-color={`rgb(${color})`}
-			style:background-color={`rgb(${color})`}
 			oninput={(v) => (range = v.currentTarget.value)}
 			name="phone"
-			type="range"
-			min="100000000"
-			max="999999999"
-			minlength="1"
+			type="tel"
 			required
+			autocomplete="tel"
+			pattern={'([0-9]{9})'}
+			maxlength={9}
 		/>
 		Kod pocztowy:
 		<input
@@ -123,7 +132,7 @@
 			checked
 			style:accent-color={`rgb(${color})`}
 		/>
-		<Button onClick={() => {}} type="submit">Gotowo</Button>
+		<Button style="secondary" onClick={() => {}} type="submit">Gotowo</Button>
 	</form>
 </main>
 

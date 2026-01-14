@@ -31,7 +31,7 @@
 		display: flex;
 		flex-direction: column;
 		padding: 16px;
-		border: 1px solid var(--primary-text);
+		border: 1px solid var(--primary);
 		border-radius: 8px;
 		gap: 16px;
 	}

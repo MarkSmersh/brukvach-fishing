@@ -2,10 +2,6 @@ import { redirect, type Handle, type HandleFetch } from '@sveltejs/kit';
 import { jwtVerify, accessFromSession } from '$lib/server/jwt';
 import { orm } from '$lib/server';
 
-export const handleFetch: HandleFetch = async ({ request, fetch }) => {
-	return fetch(request);
-};
-
 export const handle: Handle = async ({ event, resolve }) => {
 	if (
 		event.url.pathname.startsWith('/api') &&
@@ -47,8 +43,6 @@ export const handle: Handle = async ({ event, resolve }) => {
 (async () => {
 	// DATABASE CURSED TECHNIQUE...
 	// ...DISMANTLE
-
-	// await orm.schema.refreshDatabase();
-
+	// await orm.schema.refreshDatabase({ dropDb: false });
 	// console.log('DATABASE INIT COMPLETE');
 })();

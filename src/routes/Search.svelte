@@ -76,8 +76,8 @@
 
 	.search-wrapper {
 		width: 600px;
-		background-color: var(--primary-transparent);
-		backdrop-filter: blur(10px) brightness(40%);
+		/* background-color: var(--primary); */
+		backdrop-filter: blur(10px) brightness(100%);
 		position: fixed;
 		top: 0;
 		left: 0;
@@ -102,11 +102,11 @@
 	.input {
 		width: calc(100% - 32px);
 		padding: 16px;
-		background-color: var(--secondary-transparent);
+		background-color: var(--secondary);
 		color: var(--primary);
 		border-radius: 8px;
 		font-size: 18px;
-		border: 1px solid var(--primary-text);
+		border: 1px solid var(--primary);
 
 		@media screen and (max-width: 1200px) {
 			width: calc(80% - 32px);
@@ -137,6 +137,7 @@
 		align-items: center;
 		cursor: pointer;
 		transition: 0.2s;
+		/* border: 1px solid var(--primary); */
 
 		@media screen and (max-width: 1200px) {
 			display: grid;
@@ -149,8 +150,8 @@
 			height: 100%;
 			background-color: white;
 			border-radius: 8px;
-			background: var(--primary-transparent);
-			border: 1px solid var(--primary-text);
+			background: var(--primary);
+			border: 1px solid var(--primary);
 			object-fit: cover;
 
 			@media screen and (max-width: 1200px) {
@@ -171,9 +172,9 @@
 			flex: 1;
 			overflow: hidden;
 			justify-content: center;
-			background: var(--primary-transparent);
-			border: 1px solid var(--primary-text);
-			color: var(--primary-text);
+			background: var(--secondary);
+			border: 1px solid var(--primary);
+			color: var(--primary);
 
 			@media screen and (max-width: 1200px) {
 				grid-column: 1;
@@ -197,9 +198,9 @@
 			text-align: right;
 			display: flex;
 			align-items: center;
-			border: 1px solid var(--primary-text);
-			background: var(--primary-transparent);
-			background: radial-gradient(circle, rgba(255, 0, 0, 1) 0%, var(--primary-transparent) 100%);
+			border: 1px solid var(--primary);
+			backdrop-filter: brightness(60%);
+			background: transparent;
 
 			@media screen and (max-width: 1200px) {
 				padding: 8px 8px;
@@ -211,8 +212,7 @@
 
 			h3 {
 				transform: rotate(-45deg);
-				color: var(--primary-text);
-				border: 2px solid var(--primary-text);
+				color: var(--primary);
 				width: calc(100% - 16px);
 				padding: 8px;
 				text-align: center;

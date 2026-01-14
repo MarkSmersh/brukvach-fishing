@@ -3,7 +3,7 @@
 	import { request } from '$lib';
 	import Button from './ui/Button.svelte';
 	let { username } = $props();
-	import logo from '$lib/assets/sklep-komputerowy-high-resolution-logo-grayscale-transparent.png';
+	import logo from '$lib/assets/logo.png';
 	import { isMenu, isSearch } from '$lib/state';
 </script>
 
@@ -42,31 +42,30 @@
 	}
 
 	.logo-wrapper {
-		width: 20%;
 		display: flex;
 		transition: 0.2s;
 	}
 
 	.logo-wrapper:hover {
-		scale: 105%;
+		/* scale: 105%; */
 	}
 
 	.logo {
 		object-fit: contain;
-		width: 100%;
 	}
 
 	header {
 		/* background-color: var(--primary); */
 
-		background: var(--primary);
-		background: linear-gradient(90deg, var(--primary) 0%, var(--accent) 70%, var(--primary) 100%);
+		background: var(--secondary);
+		/* background: linear-gradient(90deg, var(--primary) 0%, var(--accent) 70%, var(--primary) 100%); */
 		display: flex;
 		justify-content: space-between;
-		padding: 24px;
-		width: calc(100% - 48px);
+		padding: 10px 30px;
+		width: calc(100% - 30px * 2);
 		top: 20;
 		z-index: 68;
+		height: 80px;
 	}
 
 	div {
@@ -76,7 +75,7 @@
 	}
 
 	a {
-		color: var(--primary-text);
+		color: var(--primary);
 		text-decoration: solid;
 		font-size: 24px;
 		justify-self: flex-end;

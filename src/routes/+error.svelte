@@ -1,6 +1,6 @@
 <script>
-	import cat from '$lib/assets/cat.webp';
-	import blackflash from '$lib/assets/blackflash.gif';
+	import error from '$lib/assets/error.png';
+	import sheesh from '$lib/assets/sheesh.png';
 	import { page } from '$app/stores';
 	import Image from './ui/Image.svelte';
 </script>
@@ -13,9 +13,9 @@
 			<p>{$page.error?.message}</p>
 		</div>
 		{#if $page.status >= 500}
-			<Image alt={'To same ty zrobiłes z serwerem'} src={blackflash} height={400} />
+			<Image alt={'Błąd serwera'} src={sheesh} height={400} />
 		{:else}
-			<Image alt={'AXAXAXAXAXAXAXAXAX'} src={cat} height={500} />
+			<Image alt={'Błąd'} src={error} height={500} />
 		{/if}
 	</div>
 </main>

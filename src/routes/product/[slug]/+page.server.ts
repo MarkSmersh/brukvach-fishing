@@ -10,7 +10,7 @@ export const load: PageServerLoad = async ({ params }) => {
 	}
 
 	if (slug === '-1') {
-		error(500, 'Brawo, znajdowałes przykol.');
+		error(500, 'Brawo, znajdowałes przykoł.');
 	}
 
 	const p = await em.findOne(Product, parseInt(slug));

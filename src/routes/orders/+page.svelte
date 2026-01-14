@@ -4,7 +4,7 @@
 	import Image from '../ui/Image.svelte';
 	import type { PageData } from './$types';
 	import Array from './Array.svelte';
-	import box from '$lib/assets/box.webp';
+	import box from '$lib/assets/box.jpg';
 
 	const { data }: { data: PageData } = $props();
 </script>
@@ -57,7 +57,7 @@
 				<h1>📦 Na teraz nie masz zamówień</h1>
 				<p>Najpierw musisz założyc chociażby jedną zamówienie</p>
 			</div>
-			<Image src={box} alt={'Bazowane takie zamówienie'} height={400} />
+			<Image src={box} alt={'Nie ma zamowień'} height={400} />
 		</div>
 	{/if}
 </main>
@@ -92,10 +92,11 @@
 		border: 1px solid var(--secondary);
 		border-radius: 8px;
 		padding: 20px;
-		background: linear-gradient(225deg, var(--accent) 0%, rgba(0, 0, 0, 0) 100%);
+		background: var(--secondary);
 		display: flex;
 		flex-direction: column;
 		gap: 32px;
+		color: var(--primary);
 	}
 
 	.order {

@@ -29,12 +29,11 @@
 	}
 
 	.image-wrapper {
-		border: 1px solid var(--secondary);
+		border: 1px solid var(--primary);
 		border-radius: 100%;
 		padding: 8px;
 		height: calc(100% - 16px);
 		position: absolute;
-		background: var(--primary-transparent);
 		backdrop-filter: blur(10px);
 		transition: 0.2s;
 		grid-row: 1;

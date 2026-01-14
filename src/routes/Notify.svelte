@@ -60,11 +60,11 @@
 	.notification {
 		display: flex;
 		background-color: var(--primary-transparent);
-		backdrop-filter: blur(10px);
+		backdrop-filter: blur(10px) brightness(60%);
 		padding: 20px;
 		cursor: pointer;
-		border: 1px solid var(--primary-text);
-		color: var(--primary-text);
+		border: 1px solid var(--primary);
+		color: var(--primary);
 		user-select: none;
 		border-radius: 8px;
 		gap: 8px;

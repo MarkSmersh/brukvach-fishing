@@ -96,7 +96,7 @@
 
 <style>
 	main {
-		background-image: url('../../lib/assets/kompudahter.png');
+		background-image: url('../../lib/assets/chill.png');
 		background-position: center;
 	}
 
@@ -125,7 +125,7 @@
 
 	.selector {
 		display: flex;
-		border: 2px solid var(--secondary);
+		border: 1px var(--primary) solid;
 		width: 40%;
 		padding: 8px 32px;
 		gap: 16px;
@@ -141,9 +141,9 @@
 		flex-direction: column;
 		width: 40%;
 		background-color: var(--primary);
-		background-color: var(--primary-transparent);
-		backdrop-filter: blur(20px) brightness(40%);
-		border: 2px var(--primary-text) solid;
+		/* background-color: var(--primary-transparent); */
+		backdrop-filter: blur(20px) brightness(100%);
+		border: 1px var(--primary) solid;
 		border-radius: 8px;
 		padding: 32px;
 		gap: 32px;
@@ -155,7 +155,7 @@
 		label {
 			display: flex;
 			flex-direction: column;
-			color: var(--primary-text);
+			color: var(--primary);
 			position: relative;
 
 			input {
@@ -168,8 +168,8 @@
 
 	.backdrop {
 		border-radius: 8px;
-		background-color: var(--primary);
-		background-color: var(--primary-transparent);
-		backdrop-filter: blur(20px) brightness(40%);
+		backdrop-filter: blur(20px) brightness(100%);
+		background: transparent;
+		color: var(--primary);
 	}
 </style>

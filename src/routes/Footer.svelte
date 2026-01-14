@@ -1,9 +1,6 @@
 <footer>
 	<ul>
-		<li>Marian Senchyshen</li>
 		<li>Maksym Brukvach</li>
-		<li>Łukasz Zduniak</li>
-		<!-- <li>Mark Smotkin</li> -->
 	</ul>
 </footer>
 
@@ -13,8 +10,8 @@
 		display: flex;
 		justify-content: right;
 		padding: 24px;
-		background: var(--primary);
-		background: linear-gradient(90deg, var(--primary) 0%, var(--accent) 30%, var(--primary) 100%);
+		background: var(--secondary);
+		/* background: linear-gradient(90deg, var(--primary) 0%, var(--accent) 30%, var(--primary) 100%); */
 	}
 
 	ul {
@@ -23,7 +20,7 @@
 	}
 
 	li {
-		color: var(--primary-text);
+		color: var(--primary);
 		text-decoration: solid;
 		font-size: 24px;
 		transition: 0.2s;

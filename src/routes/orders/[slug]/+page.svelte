@@ -61,7 +61,8 @@
 		flex-direction: column;
 		gap: 20px;
 		padding: 20px;
-		background: linear-gradient(225deg, var(--accent) 0%, rgba(0, 0, 0, 0) 100%);
+		color: var(--primary);
+		background: var(--secondary);
 	}
 
 	.products {

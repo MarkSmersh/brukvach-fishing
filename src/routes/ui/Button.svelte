@@ -1,7 +1,7 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
 
-	type ButtonStyle = 'primary' | 'danger';
+	type ButtonStyle = 'primary' | 'secondary' | 'danger';
 
 	interface ButtonProps {
 		onClick: () => void;
@@ -45,7 +45,7 @@
 
 	.separator {
 		width: 0.9px;
-		background-color: var(--secondary);
+		background-color: var(--primary);
 		height: 20px;
 	}
 
@@ -59,7 +59,7 @@
 	}
 
 	button:hover {
-		scale: 105%;
+		/* scale: 105%; */
 		backdrop-filter: blur(10px);
 	}
 
@@ -69,17 +69,33 @@
 	}
 
 	.primary {
-		color: var(--secondary);
-		border: 1px solid var(--secondary);
+		color: var(--primary);
+		border: 1px solid var(--primary);
 		background: rgba(0, 0, 0, 0);
 	}
 
 	.primary:hover {
+		background: var(--primary);
+		color: var(--secondary);
+	}
+
+	.primary.active {
 		background: var(--secondary);
 		color: var(--primary);
 	}
 
-	.primary.active {
+	.secondary {
+		color: var(--primary);
+		border: 1px solid var(--secondary);
+		background: var(--secondary);
+	}
+
+	.secondary:hover {
+		background: var(--primary);
+		color: var(--secondary);
+	}
+
+	.secondary.active {
 		background: var(--secondary);
 		color: var(--primary);
 	}
@@ -92,7 +108,7 @@
 
 	.danger:hover {
 		background: rgba(255, 0, 0, 0.2);
-		color: var(--primary-text);
+		color: var(--primary);
 	}
 
 	.fill {

@@ -63,10 +63,11 @@
 		display: flex;
 		width: calc(100% - 16px);
 		padding: 8px;
-		border: 1px solid var(--primary-text);
+		border: 1px solid var(--secondary);
 		border-radius: 8px;
 		height: fit-content;
-		background-color: var(--primary-transparent);
+		/* background-color: var(--primary); */
+		backdrop-filter: brightness(80%) blur(10px);
 	}
 
 	.image {
@@ -85,11 +86,11 @@
 		justify-content: center;
 		align-items: center;
 		flex: 1;
-		color: var(--primary-text);
-		background-color: var(--primary-transparent);
+		color: var(--primary);
+		/* background-color: var(--secondary); */
 		text-align: center;
 		padding: 8px 0px;
-		backdrop-filter: blur(4px) brightness(40%);
+		backdrop-filter: blur(4px) brightness(60%);
 		font-size: 12px;
 	}
 

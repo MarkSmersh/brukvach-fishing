@@ -67,12 +67,12 @@
 		padding: 32px 16px;
 		top: 0;
 		left: 0;
-		background-color: var(--primary-transparent);
-		backdrop-filter: blur(10px) brightness(40%);
+		background: transparent;
+		backdrop-filter: blur(10px) brightness(60%);
 		width: calc(100vw - 32px);
 		height: 100vh;
 		z-index: 68;
-		color: var(--primary-text);
+		color: var(--primary);
 	}
 
 	.actions {

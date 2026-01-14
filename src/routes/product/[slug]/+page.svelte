@@ -8,7 +8,7 @@
 	let { data }: { data: PageData } = $props();
 
 	async function addToCart() {
-		console.log("12331")
+		console.log('12331');
 		await request(`/api/cart/${data.id}`, 'PATCH');
 	}
 </script>
@@ -29,7 +29,7 @@
 			</div>
 			<div class="price">
 				<h2>Cena produktu: {data.price}.00 zł</h2>
-				<Button style="primary" onClick={() => addToCart()}>Dodaj do koszyka</Button>
+				<Button style="secondary" onClick={() => addToCart()}>Dodaj do koszyka</Button>
 			</div>
 		</div>
 		<Image src={data.image} alt={data.name} height={400} />

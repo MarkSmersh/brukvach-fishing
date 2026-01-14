@@ -65,7 +65,7 @@
 		onmouseleave={() => onMouseLeave()}
 		style:transform={`rotateX(${xRotate}deg) rotateY(${-yRotate}deg)`}
 		bind:this={card}
-		style:box-shadow={`${-yRotate}px ${-xRotate}px 16px rgba(0, 0, 0, .8)`}
+		style:box-shadow={`${-yRotate}px ${-xRotate}px 24px rgba(0, 0, 0, .4)`}
 	>
 		<div class="item">
 			<div class="image-wrapper">
@@ -109,8 +109,9 @@
 		align-items: center;
 		border: 1px solid var(--secondary);
 		border-radius: 8px;
-		background: rgb(0, 3, 94);
-		background: linear-gradient(225deg, var(--accent) 0%, rgba(0, 0, 0, 0) 100%);
+		background: var(--secondary);
+		color: var(--primary);
+		/* background: linear-gradient(225deg, var(--secondary) 0%, rgba(0, 0, 0, 0) 100%); */
 		box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.8);
 	}
 

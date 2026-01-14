@@ -22,7 +22,7 @@ export const load: PageServerLoad = async ({ cookies }) => {
 	);
 
 	if (!user) {
-		return new Response('Nie ma takiego użytkownika.', { status: 404 });
+		error(404, 'Nie ma takiego użytkownika.');
 	}
 
 	let total = 0;

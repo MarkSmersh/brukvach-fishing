@@ -34,7 +34,7 @@
 				{/each}
 			</div>
 			<h2>Cena ogólna: {data.total}.00 zł</h2>
-			<Button onClick={() => goto('/cart/order')}>Założyć zamówenie</Button>
+			<Button style="secondary" onClick={() => goto('/cart/order')}>Założyć zamówenie</Button>
 		</div>
 	{:else}
 		<div class="no-cart">
@@ -42,7 +42,7 @@
 				<h1>🛒 Koszyk jest pusty</h1>
 				<p>Wyszukaj produkty i pojawią się tutaj po ich dodaniu</p>
 			</div>
-			<Image src={cart} alt={'Koszyk bazowany'} height={400} />
+			<Image src={cart} alt={'Pusty koszyk'} height={400} />
 		</div>
 	{/if}
 </main>

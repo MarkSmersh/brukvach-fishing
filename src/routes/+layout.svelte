@@ -30,17 +30,18 @@
 	}
 
 	:root {
-		--primary: #222222;
-		--primary-transparent: rgb(51, 51, 51, 0.2);
-		--primary-text: #ffffff;
+		--primary: #ebf1ff;
+		/* --primary-transparent: rgb(51, 51, 51, 0.2); */
 
-		--secondary: #f3f3f3;
-		--secondary-transparent: rgb(243, 243, 243, 0.5);
-		--secondary-text: #000000;
+		--secondary: #1c1f24;
+		/* --secondary-transparent: rgba(28, 31, 36, 0.5); */
+		/* --secondary-transparent: #1c1f24; */
 
-		--accent: hsl(240, 100%, 20%);
+		--accent: hsl(140, 100%, 20%);
 
 		--mobile-screen: 1200px;
+
+		color: var(--secondary);
 	}
 
 	:global(main) {
