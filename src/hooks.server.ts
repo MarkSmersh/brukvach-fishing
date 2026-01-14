@@ -1,6 +1,7 @@
-import { redirect, type Handle, type HandleFetch } from '@sveltejs/kit';
+import { redirect, type Handle } from '@sveltejs/kit';
 import { jwtVerify, accessFromSession } from '$lib/server/jwt';
 import { orm } from '$lib/server';
+import { building } from '$app/environment';
 
 export const handle: Handle = async ({ event, resolve }) => {
 	if (
@@ -41,8 +42,8 @@ export const handle: Handle = async ({ event, resolve }) => {
 };
 
 (async () => {
-	// DATABASE CURSED TECHNIQUE...
-	// ...DISMANTLE
-	// await orm.schema.refreshDatabase({ dropDb: false });
-	// console.log('DATABASE INIT COMPLETE');
+	if (!building) {
+		await orm?.schema.updateSchema();
+		console.log('DATABASE INIT COMPLETE');
+	}
 })();

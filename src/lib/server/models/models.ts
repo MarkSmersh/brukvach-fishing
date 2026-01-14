@@ -6,20 +6,20 @@ import {
 	Collection,
 	OneToMany,
 	ManyToOne
-} from '@mikro-orm/core';
+} from '@mikro-orm/postgresql';
 
 @Entity()
 export class User {
-	@PrimaryKey({ type: "int" })
+	@PrimaryKey({ type: 'int' })
 	id!: number;
 
-	@Property({ type: "string", unique: true })
+	@Property({ type: 'string', unique: true })
 	username!: string;
 
-	@Property({ type: "string" })
+	@Property({ type: 'string' })
 	password!: string;
 
-	@Property({ type: "string" })
+	@Property({ type: 'string' })
 	sessionToken!: string;
 
 	@OneToOne(() => Cart, { inversedBy: 'user' })
@@ -31,7 +31,7 @@ export class User {
 
 @Entity()
 export class Cart {
-	@PrimaryKey({ type: "int" })
+	@PrimaryKey({ type: 'int' })
 	id!: number;
 
 	@OneToOne(() => User, { orphanRemoval: true, mappedBy: 'cart' })
@@ -43,19 +43,19 @@ export class Cart {
 
 @Entity()
 export class Product {
-	@PrimaryKey({ type: "int" })
+	@PrimaryKey({ type: 'int' })
 	id!: number;
 
-	@Property({ type: "string" })
+	@Property({ type: 'string' })
 	name!: string;
 
-	@Property({ type: "string", length: 4000 })
+	@Property({ type: 'string', length: 4000 })
 	description!: string;
 
-	@Property({ type: "string" })
+	@Property({ type: 'string' })
 	image!: string;
 
-	@Property({ type: "int" })
+	@Property({ type: 'int' })
 	price!: number;
 
 	@OneToMany(() => ItemCart, 'product', { orphanRemoval: true })
@@ -64,7 +64,7 @@ export class Product {
 
 @Entity()
 export class ItemCart {
-	@PrimaryKey({ type: "int" })
+	@PrimaryKey({ type: 'int' })
 	id!: number;
 
 	@ManyToOne(() => Cart)
@@ -73,13 +73,13 @@ export class ItemCart {
 	@ManyToOne(() => Product)
 	product!: Product;
 
-	@Property({ type: "int", default: 0 })
+	@Property({ type: 'int', default: 0 })
 	quantity!: number;
 }
 
 @Entity()
 export class Order {
-	@PrimaryKey({ type: "int" })
+	@PrimaryKey({ type: 'int' })
 	id!: number;
 
 	@OneToMany(() => OrderItem, 'order')
@@ -88,10 +88,10 @@ export class Order {
 	@ManyToOne(() => Address)
 	address!: Address;
 
-	@Property({ type: "string", length: 200 })
+	@Property({ type: 'string', length: 200 })
 	comment?: string;
 
-	@Property({ type: "int" })
+	@Property({ type: 'int' })
 	total!: number;
 
 	@ManyToOne(() => User)
@@ -103,7 +103,7 @@ export class Order {
 
 @Entity()
 export class OrderItem {
-	@PrimaryKey({ type: "int" })
+	@PrimaryKey({ type: 'int' })
 	id!: number;
 
 	@ManyToOne(() => Order)
@@ -112,16 +112,16 @@ export class OrderItem {
 	@ManyToOne(() => Product)
 	product!: Product;
 
-	@Property({ type: "int" })
+	@Property({ type: 'int' })
 	quantity!: number;
 
-	@Property({ type: "int" })
+	@Property({ type: 'int' })
 	pricePerOne!: number;
 }
 
 @Entity()
 export class Address {
-	@PrimaryKey({ type: "int" })
+	@PrimaryKey({ type: 'int' })
 	id!: number;
 
 	@OneToMany(() => Order, 'address')
@@ -130,18 +130,18 @@ export class Address {
 	@ManyToOne(() => User)
 	user!: User;
 
-	@Property({ type: "string" })
+	@Property({ type: 'string' })
 	firstName!: string;
 
-	@Property({ type: "string" })
+	@Property({ type: 'string' })
 	secondName!: string;
 
-	@Property({ type: "string" })
+	@Property({ type: 'string' })
 	postal!: string;
 
-	@Property({ type: "string" })
+	@Property({ type: 'string' })
 	street!: string;
 
-	@Property({ type: "string" })
+	@Property({ type: 'string' })
 	phone!: string;
 }
