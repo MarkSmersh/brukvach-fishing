@@ -1,4 +1,4 @@
-import * as jwt from 'jsonwebtoken';
+import jwt from 'jsonwebtoken';
 import { JWT_TOKEN } from '$env/static/private';
 import { User } from './models/models';
 import { em } from './db';

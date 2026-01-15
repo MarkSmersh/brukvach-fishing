@@ -1,0 +1,23 @@
+services:
+  web:
+    build:
+      context: .
+    restart: always
+    networks:
+      - sex
+    ports:
+      - "3000:3000"
+
+  pg:
+    image: postgres:alpine
+    restart: always
+    environment:
+      POSTGRES_PASSWORD: 445552
+      POSTGRES_USER: ss
+      POSTGRES_DB: brukvach_fishing
+    networks:
+      - sex
+
+networks:
+  sex:
+    driver: bridge
